@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>💖 Valentine Surprise 💖</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            text-align: center;
+            font-family: Arial, sans-serif;
+            color: white;
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        button {
+            padding: 15px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color: red;
+            color: white;
+        }
+
+        button:hover {
+            background-color: darkred;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>💘 Welcome My Love 💘</h1>
+    <button onclick="startSurprise()">Click for Surprise ❤️</button>
+
+    <script>
+        function startSurprise() {
+            let name = prompt("Enter your handsome name:");
+            alert("Hello " + name + " ❤️\nYou are my strength,\nMy happiness,\nMy forever love 🌹");
+
+            let answer = confirm("Will you be my Valentine forever? 💍");
+
+            if(answer) {
+                alert("Yayyyy! I love you sooo much ❤️❤️❤️");
+            } else {
+                alert("No option! You are mine forever 😄💕");
+            }
+        }
+    </script>
+
+</body>
+</html>
